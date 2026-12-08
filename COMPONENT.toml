@@ -8,7 +8,7 @@ upstream = []
 
 [contract]
 provides = ["debian-chroot-runner", "debian-native-exec"]
-depends_on = ["sigmaos-debian-compat"]
+depends_on = ["SigmaOS-debian-compat"]
 
 [maturity]
 status = "Production"
