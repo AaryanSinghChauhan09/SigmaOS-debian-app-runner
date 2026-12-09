@@ -303,7 +303,10 @@ impl BwrapSpec {
         if self.share_wayland {
             if let Ok(xdg) = std::env::var("XDG_RUNTIME_DIR") {
                 let wayland_sock = format!("{xdg}/wayland-0");
-                let chroot_xdg = "/run/user/1000";
+                // The runtime dir basename is the uid (`/run/user/<uid>`) —
+                // hardcoding 1000 breaks every other user.
+                let uid_dir = xdg.rsplit('/').next().unwrap_or("1000");
+                let chroot_xdg = format!("/run/user/{uid_dir}");
                 args.extend_from_slice(&[
                     "--bind".to_string(),
                     wayland_sock,
@@ -599,6 +602,25 @@ mod tests {
         };
         let args = spec.args();
         assert!(args.iter().any(|a| a.contains(".X11-unix")));
+    }
+
+    #[test]
+    fn bwrap_wayland_uses_xdg_uid_not_hardcoded_1000() {
+        std::env::set_var("XDG_RUNTIME_DIR", "/run/user/1001");
+        let spec = BwrapSpec {
+            chroot_path: PathBuf::from("/opt/debian"),
+            executable: "/usr/bin/foot".to_string(),
+            exec_args: vec![],
+            share_x11: false,
+            share_wayland: true,
+            share_home: false,
+            extra_binds: vec![],
+        };
+        let args = spec.args();
+        let joined = args.join(" ");
+        assert!(joined.contains("/run/user/1001/wayland-0"));
+        assert!(!joined.contains("/run/user/1000/wayland-0"));
+        std::env::remove_var("XDG_RUNTIME_DIR");
     }
 
     #[test]
