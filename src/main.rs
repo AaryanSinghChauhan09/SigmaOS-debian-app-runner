@@ -13,9 +13,7 @@ use sigmaos_debian_app_runner::{
 use std::path::{Path, PathBuf};
 use std::process::Command;
 
-fn usage() -> ! {
-    eprintln!(
-        "Usage: sigmaos-debian-run <command> [options]\n\
+const USAGE: &str = "Usage: sigmaos-debian-run <command> [options]\n\
          \n\
          Commands:\n\
          \x20 create   --path DIR --suite SUITE [--arch ARCH] [--label LABEL]\n\
@@ -24,9 +22,16 @@ fn usage() -> ! {
          \x20 desktop  APP_NAME CHROOT_DIR BINARY [--icon ICON]\n\
          \n\
          Suites: bookworm bullseye trixie jammy noble\n\
-         --plain uses plain chroot instead of bwrap for `run`."
-    );
+         --plain uses plain chroot instead of bwrap for `run`.";
+
+fn usage() -> ! {
+    eprintln!("{USAGE}");
     std::process::exit(2);
+}
+
+fn help() -> ! {
+    println!("{USAGE}");
+    std::process::exit(0);
 }
 
 fn parse_suite(s: &str) -> DebianSuite {
@@ -237,7 +242,7 @@ fn main() {
         "install" => cmd_install(rest),
         "run" => cmd_run(rest),
         "desktop" => cmd_desktop(rest),
-        "-h" | "--help" | "help" => usage(),
+        "-h" | "--help" | "help" => help(),
         other => {
             eprintln!("unknown command: {other}");
             usage();
