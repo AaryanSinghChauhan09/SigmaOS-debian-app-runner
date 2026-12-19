@@ -54,6 +54,14 @@ install -m 755 "target/${PROFILE}/sigmaos-debian-run" \
 install -m 644 debian/copyright \
         "${STAGE}/usr/share/doc/sigmaos-debian-app-runner/copyright"
 
+# changelog.Debian.gz — Debian policy changelog for the overlay package.
+{
+    printf '%s (%s) trixie-sigmaos; urgency=medium\n\n' "sigmaos-debian-app-runner" "$DEB_VERSION"
+    printf '  * Initial SigmaOS overlay packaging.\n\n'
+    printf ' -- SigmaOS Contributors <sigmaos@users.noreply.github.com>  %s\n' \
+        "$(date -u '+%a, %d %b %Y %H:%M:%S %z')"
+} | gzip -n > "${STAGE}/usr/share/doc/sigmaos-debian-app-runner/changelog.Debian.gz"
+
 cat > "${STAGE}/DEBIAN/control" <<EOF
 Package: sigmaos-debian-app-runner
 Version: ${DEB_VERSION}
