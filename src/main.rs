@@ -1,4 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
+#![forbid(unsafe_code)]
 //! `sigmaos-debian-run` — CLI front-end for the SigmaOS Debian chroot runner.
 //!
 //! Commands:
