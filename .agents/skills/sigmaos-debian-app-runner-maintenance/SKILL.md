@@ -1,6 +1,6 @@
 ---
 name: sigmaos-debian-app-runner-maintenance
-description: Maintain SigmaOS-debian-app-runner (system): Manages debootstrap Debian chroots on SigmaOS, enabling native execution of Debian applications. Handles chroot creation, app installation, and sandboxed launch.
+description: "Maintain SigmaOS-debian-app-runner (system): Manages debootstrap Debian chroots on SigmaOS, enabling native execution of Debian applications. Handles chroot creation, app installation, and sandboxed launch."
 ---
 
 # SigmaOS-debian-app-runner Maintenance & Parity Skill
