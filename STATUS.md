@@ -62,3 +62,11 @@ Architectural and reliability patterns inspired by mature open-source components
 1. Implement capability-based sandboxing, constant-time secret verification, and tamper-evident audit trails (Polkit/age/bubblewrap pattern).
 2. Expand negative/adversarial test suites covering privilege escalation, path traversal, and malformed policy rules.
 3. Integrate automated secret-scanning and dependency-vulnerability audits into every PR/CI run.
+
+## Debian-Edition Readiness
+
+- [ ] On the Debian edition this should consume the system `debootstrap` +
+      `apt` rather than reimplementing them; keep the chroot runner for the
+      Arch track where apt is absent.
+- [ ] App chroots must reuse `SigmaOS-debian-compat` link mapping and honor
+      `apt` sandbox options (`APT::Sandbox::User`) for untrusted packages.
