@@ -11,13 +11,13 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust crate — 2 source file(s), ~941 LOC
 - **Language:** rust · **Maturity:** Production
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** fix(deb): strip ELF payload and repair changelog test (2026-12-20)
+- **Last commit:** docs(wiki): Debian-track readiness pointer for agents (2026-12-20)
 - **Working tree:** clean
 
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-debian-app-runner.git
-- **Unpushed commits:** 0
+- **Unpushed commits:** 3
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** debian-chroot-runner, debian-native-exec
