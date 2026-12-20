@@ -1,0 +1,48 @@
+# SigmaOS-debian-app-runner Component Wiki
+
+Manages debootstrap Debian chroots on SigmaOS, enabling native execution of Debian applications. Handles chroot creation, app installation, and sandboxed launch.
+
+## Overview
+
+SigmaOS-debian-app-runner is a SigmaOS component. **Language:** rust · **Tier:** 2 · **Stability:** stable
+
+**Provides:** `debian-chroot-runner` `debian-native-exec`
+
+**Depends on:** `SigmaOS-debian-compat`
+
+**License:** GPL-3.0-or-later · **Maturity:** Production
+
+**Test evidence:** Unit tested (AAA pattern); tests/build-deb.sh PASS
+
+## Engineering principles
+
+SigmaOS components follow fleet-wide rules: single responsibility,
+fail-fast errors, secure defaults, SOLID/GRASP, DRY/KISS/YAGNI,
+AAA + FIRST testing, SigmaOS identity only, GPL-3.0-or-later, and
+`#![forbid(unsafe_code)]` outside kernel/driver modules.
+
+## Development & verification
+
+Run the build/test/lint gates before committing:
+
+```sh
+cargo build
+cargo test
+cargo clippy -- -D warnings
+cargo fmt --check
+```
+
+See `AGENTS.md` and `COMPONENT.toml` for the full contract and agent rules.
+
+## Roadmap
+
+**Next milestone:** ISO integration
+
+## See Also
+
+- [Home](Home.md)
+- [SigmaOS connector](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet registry and hub
+
+---
+
+*This page summarizes registry metadata; implementation details are established from the component repository's source, CI, and release evidence.*
