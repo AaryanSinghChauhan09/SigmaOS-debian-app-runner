@@ -19,18 +19,18 @@ Use this skill whenever modifying `SigmaOS-debian-app-runner` code, tests, manif
 | **Category** | Utilities |
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
-| **Tier** | Not recorded |
+| **Tier** | Tier 2 |
 | **Provides** | "debian-chroot-runner", "debian-native-exec" |
 | **Depends on** | "SigmaOS-debian-compat" |
 
 ## 2. Current Status
 
-- **Working State:** Not recorded
-- **Maturity:** Not recorded
-- **Test Evidence:** Not recorded
-- **Next Milestone:** Not recorded
-- **CI Workflows:** Not recorded
-- **Git State:** Not recorded
+- **Working State:** Implemented — see STATUS.md
+- **Maturity:** Production
+- **Test Evidence:** Unit tested (AAA pattern)
+- **Next Milestone:** ISO integration
+- **CI Workflows:** ci.yml
+- **Git State:** `main` @ e4de1ff; uncommitted changes present
 
 ## 3. Rules & Guidelines
 
