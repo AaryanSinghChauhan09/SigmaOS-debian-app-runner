@@ -20,7 +20,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Unpushed commits:** 0
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
-- **Provides:** `debian-chroot-runner`, `debian-native-exec`
+- **Provides:** debian-chroot-runner, debian-native-exec
 - **Depends on:** SigmaOS-debian-compat
 
 ## What's next
