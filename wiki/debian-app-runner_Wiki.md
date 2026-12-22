@@ -6,7 +6,7 @@ Manages debootstrap Debian chroots on SigmaOS, enabling native execution of Debi
 
 SigmaOS-debian-app-runner is a SigmaOS component. **Language:** rust · **Tier:** 2 · **Stability:** stable
 
-**Provides:** `debian-chroot-runner` `debian-native-exec`
+**Provides:** `debian-chroot-runner`, `debian-native-exec`
 
 **Depends on:** `SigmaOS-debian-compat`
 
