@@ -3,7 +3,7 @@ name = "sigmaos_debian_app_runner"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS Debian app runner: manages debootstrap Debian chroots for running Debian apps natively on SigmaOS"
+description = "Manages debootstrap Debian chroots on SigmaOS, enabling native execution of Debian applications. Handles chroot creation, app installation, and sandboxed launch."
 
 [lib]
 name = "sigmaos_debian_app_runner"
