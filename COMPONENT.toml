@@ -12,6 +12,6 @@ provides = ["debian-chroot-runner", "debian-native-exec"]
 depends_on = ["SigmaOS-debian-compat"]
 
 [maturity]
-status = "Production"
+status = "Stable"
 test_evidence = "Unit tested (AAA pattern); tests/build-deb.sh PASS"
 next_milestone = "ISO integration"
