@@ -4,6 +4,7 @@ tier = 2
 stability = "stable"
 language = "rust"
 description = "Manages debootstrap Debian chroots on SigmaOS, enabling native execution of Debian applications. Handles chroot creation, app installation, and sandboxed launch."
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
