@@ -27,3 +27,7 @@ it cannot collide with the corresponding Debian package.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## See Also
+
+## Depends on
+
+- [SigmaOS-debian-compat](https://github.com/AaryanSinghChauhan09/SigmaOS-debian-compat) — Debian application compatibility layer for SigmaOS: LSB compliance, multiarch library path mapping, ldconfig shim generation, and runtime link compatibility checks.
