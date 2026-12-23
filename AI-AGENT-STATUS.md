@@ -9,9 +9,9 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Component:** SigmaOS-debian-app-runner
 - **Description:** Manages debootstrap Debian chroots on SigmaOS, enabling native execution of Debian applications. Handles chroot creation, app installation, and sandboxed launch.
 - **Implementation:** Rust — 3 source file(s), ~1006 LOC + 3 shell script(s), ~197 LOC
-- **Language:** rust · **Maturity:** Production
+- **Language:** rust · **Maturity:** Stable
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** chore: sync Cargo.toml description from component manifest (2026-12-22)
+- **Last commit:** chore(manifest): normalize maturity.status to canonical vocabulary (2026-12-23)
 - **Working tree:** clean
 
 ## Connection status
@@ -25,7 +25,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 ## What's next
 
-- **Declared maturity:** `Production`
+- **Declared maturity:** `Stable`
 - **Next milestone:** ISO integration
 - **Test evidence:** Unit tested (AAA pattern); tests/build-deb.sh PASS
 - Declared next milestone: ISO integration
