@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Manages debootstrap Debian chroots on SigmaOS, enabling native execution of Debian applications. Handles chroo
- Manages debootstrap Debian chroots on SigmaOS, enabling native execution of Debian applications. Handles chroo
+ SigmaOS component: Manages debootstrap Debian chroots on SigmaOS, enabling native execution of Debian applications. Handles chroo
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
